@@ -1,4 +1,4 @@
-# pi-roam-hooks
+# pi-roam
 
 [Pi](https://pi.dev) extension that wires [roam](https://roam-code.com) compile/verify hooks into every agent turn.
 
@@ -15,14 +15,14 @@ Everything is **fail-open**: a broken roam install never blocks a turn. If roam 
 ## Install
 
 ```bash
-pi install npm:pi-roam-hooks
+pi install npm:pi-roam
 ```
 
 Or add to your project's `.pi/settings.json`:
 
 ```json
 {
-  "packages": ["npm:pi-roam-hooks"]
+  "packages": ["npm:pi-roam"]
 }
 ```
 
