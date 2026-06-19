@@ -1,5 +1,5 @@
 {
-  "name": "pi-roam",
+  "name": "pi-roam-code",
   "version": "1.0.0",
   "description": "Roam compile/verify hooks for pi — injects pre-computed plan context before agent turns and auto-fixes post-edit findings",
   "license": "MIT",
