@@ -1,0 +1,24 @@
+{
+  "name": "pi-roam-hooks",
+  "version": "1.0.0",
+  "description": "Roam compile/verify hooks for pi — injects pre-computed plan context before agent turns and auto-fixes post-edit findings",
+  "license": "MIT",
+  "author": "",
+  "keywords": [
+    "pi-package",
+    "roam",
+    "pi-extension"
+  ],
+  "files": [
+    "index.ts"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
